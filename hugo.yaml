@@ -223,9 +223,6 @@ languages:
               Financial management platform for small and medium businesses. Tracks cash flow,
               accounts payable/receivable, and generates management reports.
             image: /images/projects/sofin.png
-            featured:
-              name: Conhecer
-              link: https://solucoesintegradas.com.br/sofin/
           - title: "Quantto"
             content: |-
               Pricing intelligence platform for grocery retail. Monitors competitor prices from
@@ -244,22 +241,6 @@ languages:
             featured:
               name: Conhecer
               link: https://solucoesintegradas.com.br/en/cases/electrical-asset-detection/
-          - title: "CompraCerta"
-            content: |-
-              Procurement optimization tool for retail. Automates supplier comparison,
-              purchase order generation, and spending analysis.
-            image: /images/projects/compracerta.png
-            featured:
-              name: Conhecer
-              link: https://solucoesintegradas.com.br/compracerta/
-          - title: "MeuSeguro+"
-            content: |-
-              Insurance quotation aggregator. Connects brokers and insurers to generate
-              and compare policy quotes across multiple providers in a single workflow.
-            image: /images/projects/meuseguro+.png
-            featured:
-              name: Conhecer
-              link: https://solucoesintegradas.com.br/en/products/#meuseguro
       achievements:
         items:
           - title: "Champion — IEEE Very Small Size · Brazilian Robotics Competition"
@@ -576,9 +557,6 @@ params:
           Plataforma de gestão financeira para pequenas e médias empresas. Acompanha fluxo de caixa,
           contas a pagar/receber e gera relatórios gerenciais.
         image: /images/projects/sofin.png
-        featured:
-          name: Conhecer
-          link: https://solucoesintegradas.com.br/sofin/
       - title: "Quantto"
         content: |-
           Plataforma de inteligência de preços para o varejo supermercadista. Monitora os preços
@@ -597,22 +575,6 @@ params:
         featured:
           name: Conhecer
           link: https://solucoesintegradas.com.br/cases/detector-ativos-eletricos/
-      - title: "CompraCerta"
-        content: |-
-          Ferramenta de otimização de compras para varejo. Automatiza comparação de fornecedores,
-          geração de pedidos de compra e análise de gastos.
-        image: /images/projects/compracerta.png
-        featured:
-          name: Conhecer
-          link: https://solucoesintegradas.com.br/compracerta/
-      - title: "MeuSeguro+"
-        content: |-
-          Agregador de cotações de seguros. Conecta corretores e seguradoras para gerar e comparar
-          cotações de apólices de múltiplos provedores em um único fluxo de trabalho.
-        image: /images/projects/meuseguro+.png
-        featured:
-          name: Conhecer
-          link: https://solucoesintegradas.com.br/produtos/#meuseguro
 
   contact:
     enable: true
