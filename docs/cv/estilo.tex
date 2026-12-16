@@ -1,0 +1,24 @@
+% Estilo comum dos currículos (XeLaTeX), em duas colunas. Conteúdo em curriculo.tex e resume.tex.
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=0mm]{geometry}
+\usepackage{fontspec,xcolor,ragged2e,eso-pic}
+\setmainfont{Barlow}[Path=fontes/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-SemiBold,ItalicFont=*-Italic]
+\newfontfamily\titulo{BarlowCondensed-Bold}[Path=fontes/,Extension=.ttf]
+\definecolor{escuro}{HTML}{0B2B33}\definecolor{petroleo}{HTML}{0F4A57}\definecolor{coral}{HTML}{FF8A66}\definecolor{etiqueta}{HTML}{28616D}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\topskip}{0pt}\pagestyle{empty}
+\newcommand\solto{\RaggedRight\hyphenpenalty=10000\exhyphenpenalty=10000\emergencystretch=3em}
+\AddToShipoutPictureBG{\AtPageLowerLeft{\color{petroleo}\rule{68mm}{\paperheight}}}
+% \pagina{faixa lateral}{coluna principal}
+\newcommand\pagina[2]{\vspace*{14mm}\nointerlineskip\noindent\hspace*{8mm}\begin{minipage}[t]{53mm}\vspace{0pt}\solto\color{white}#1\end{minipage}\hspace{15mm}\begin{minipage}[t]{124mm}\vspace{0pt}\solto\color{escuro}#2\end{minipage}}
+% Faixa lateral
+\newcommand\nome{{\titulo\fontsize{31}{30}\selectfont André\\Cavalcanti}\par\vspace{7pt}}
+\newcommand\lado[1]{\par\vspace{13pt}{\titulo\fontsize{14}{15}\selectfont\color{coral}#1\strut}\par{\color{coral}\hrule height .8pt}\vspace{6pt}}
+\newcommand\dado[3]{{\small #1}\par\textbf{#2}\par#3\par\vspace{6pt}}
+\newcommand\grupo[2]{\textbf{#1}\par\vspace{3pt}{\lineskip=3pt\lineskiplimit=3pt #2\par}\vspace{7pt}}
+\newcommand\e[1]{{\setlength{\fboxsep}{2.5pt}\colorbox{etiqueta}{\small\strut#1}} }
+% Coluna principal
+\newcommand\secao[1]{{\titulo\fontsize{18}{19}\selectfont\color{petroleo}#1\strut}\par{\color{coral}\hrule height 1.6pt}\vspace{8pt}}
+% \cargo: título, período, organização, texto
+\newcommand\cargo[4]{\textbf{\large #1}\hfill{\color{petroleo}#2}\par{\color{petroleo}#3}\par\vspace{2pt}#4\par\vspace{11pt}}
+\newcommand\pub[3]{\begin{minipage}[t]{12mm}\leavevmode\color{petroleo}#1\end{minipage}\begin{minipage}[t]{112mm}\solto\textbf{#2}\\#3\end{minipage}\par\vspace{7pt}}

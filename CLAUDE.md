@@ -16,29 +16,21 @@ hugo server
 hugo --gc --minify --baseURL "https://afcavalcanti.github.io/"
 ```
 
-No npm, Node.js, or other build tools — pure Hugo.
+No npm, Node.js, or other build tools: pure Hugo (extended, for WebP).
 
 ## Architecture
 
-### Configuration-driven content
+- **Content:** `data/pt.yaml` and `data/en.yaml` hold all page text (chapters, companies, education, publications, products, contact). Update both files together.
+- **Configuration:** `hugo.yaml` holds only site settings, languages and the Google Analytics ID.
+- **Layout:** own layout, no theme. `layouts/index.html` is the page, `layouts/404.html` the error page, `layouts/partials/` the shared pieces, `assets/css/site.css` the styles.
+- **Photos:** `assets/percurso/`, referenced by file name in the data files; Hugo generates resized WebP versions.
+- **Languages:** Portuguese at `/` (`content/pt/`), English at `/en/` (`content/en/`).
+- **Static files:** resumes at `static/resume.pdf` and `static/en/resume.pdf`; favicons and social cards (`og-pt.png`, `og-en.png`) in `static/images/`.
 
-All portfolio content (experience, education, projects, achievements, skills, social links, section visibility) lives in **`hugo.yaml`** — not in markdown files. This is the primary file to edit for content changes.
+### Resumes
 
-### Multilingual structure
+Sources in `docs/cv/`: `curriculo.tex` (PT), `resume.tex` (EN), `estilo.tex` (shared style), `fontes/` (Barlow, OFL). Compile from `docs/cv/` with `xelatex -output-directory=build <file>.tex` and copy the PDFs to `static/resume.pdf` and `static/en/resume.pdf`. Keep them consistent with `data/*.yaml`.
 
-- **Portuguese (default):** `content/_index.md` + `[languages.pt]` section in `hugo.yaml`
-- **English:** `content/en/_index.md` + `[languages.en]` section in `hugo.yaml`
+## Deployment
 
-Each language block in `hugo.yaml` has its own copy of all content sections. When updating content, update both language blocks.
-
-### Theme
-
-Uses [hugo-profile](https://github.com/gurusabarish/hugo-profile) as a Git submodule at `themes/hugo-profile/`. Custom overrides go in `layouts/partials/` (takes precedence over theme templates).
-
-### Static assets
-
-Images referenced in `hugo.yaml` are stored in `static/images/`. Resume PDF is at `static/resume.pdf`.
-
-### Deployment
-
-`.github/workflows/deploy.yml` — builds and publishes to GitHub Pages on every push to `main`. No manual deployment step needed.
+`.github/workflows/deploy.yml` builds and publishes to GitHub Pages on every push to `main`.

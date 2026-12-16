@@ -1,0 +1,5 @@
+{{- $img := resources.Get (printf "percurso/%s" .arquivo) -}}
+{{- $w := cond (gt $img.Width 1360) 1360 $img.Width -}}
+{{- $g := $img.Resize (printf "%dx webp q82" $w) -}}
+{{- $p := $img.Resize (printf "%dx webp q80" (cond (gt $img.Width 680) 680 $img.Width)) -}}
+<img src="{{ $g.RelPermalink }}" srcset="{{ $p.RelPermalink }} {{ $p.Width }}w{{ if gt $g.Width $p.Width }}, {{ $g.RelPermalink }} {{ $g.Width }}w{{ end }}" sizes="{{ .sizes }}" width="{{ $g.Width }}" height="{{ $g.Height }}" alt="{{ .alt }}" loading="{{ .loading | default "lazy" }}"{{ with .posicao }} style="object-position:{{ . | safeCSS }}"{{ end }}>

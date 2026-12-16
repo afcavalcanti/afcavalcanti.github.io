@@ -1,0 +1,213 @@
+descricao: Engenheiro mecânico que passou pela robótica e pela gerência de fábrica e hoje desenvolve software e
+  IA para a indústria.
+menu:
+  percurso: Percurso
+  empresas: Empresas
+  publicacoes: Publicações
+  contato: Contato
+pular: Ir para o conteúdo
+outro:
+  sigla: EN
+  nome: English
+titulo: De robôs de futebol à IA na indústria
+intro: Passei pela robótica e pela gerência de fábrica. Hoje desenvolvo software e IA.
+retrato: Foto de André Cavalcanti
+capitulos:
+- cor: escuro
+  ano: '2013'
+  titulo: Campeão brasileiro de robótica
+  texto: Na equipe Poti, da UFRN, desenvolvi o mecanismo de chute dos robôs de futebol.
+  destaque: Categoria IEEE Very Small Size
+  fotos:
+  - arquivo: trofeu.jpg
+    legenda: Equipe com o troféu da Competição Brasileira de Robótica
+    posicao: 50% 50%
+  - arquivo: arena.jpg
+    legenda: Campo de jogo durante a competição
+    posicao: 50% 50%
+  link:
+    texto: Artigo no SBR-LARS 2014
+    url: https://doi.org/10.1109/SBR.LARS.Robocontrol.2014.33
+- cor: gelo
+  ano: '2015'
+  titulo: Um VANT para missões espaciais
+  texto: No Centro de Lançamento da Barreira do Inferno, desenvolvi o suporte que transporta e lança carga a partir
+    da aeronave.
+  destaque: Projeto SPACEVANT
+  fotos:
+  - arquivo: vant-bancada.jpg
+    legenda: Equipe do projeto com o VANT na bancada
+    posicao: 50% 45%
+  - arquivo: vant-estrutura.jpg
+    legenda: Equipe sobre uma estrutura metálica
+    posicao: 50% 36%
+  - arquivo: vant-controle.jpg
+    legenda: Equipe em uma sala com painéis de controle
+    posicao: 50% 40%
+  link:
+    texto: Artigo no CONEM 2016
+    url: https://doi.org/10.20906/CPS/CON-2016-0414
+- cor: coral
+  ano: '2017'
+  titulo: Sensores para reabilitar a mão
+  texto: Dei continuidade ao NEDGlove, luva com sensores para fisioterapia com jogos. Fiz melhorias e a comparei
+    com o Leap Motion.
+  destaque: Apresentado no congresso de iniciação científica da UFRN
+  fotos:
+  - arquivo: luva.jpg
+    legenda: 'Apresentação da luva NEDGlove. Vídeo: COMC&T'
+    posicao: 50% 50%
+  - arquivo: leap-mao.jpg
+    legenda: Mão virtual controlada pelo Leap Motion
+    posicao: 50% 50%
+  - arquivo: leap-jogo.jpg
+    legenda: Jogo controlado pelo movimento da mão
+    posicao: 50% 40%
+  link:
+    texto: Artigo no SVR 2017
+    url: https://doi.org/10.1109/SVR.2017.49
+- cor: petroleo
+  ano: '2021'
+  titulo: Da manutenção à gerência da fábrica
+  texto: Na Implasverde, implantei o planejamento da manutenção, liderando uma equipe de 10 pessoas. Em 2022, assumi
+    a gerência industrial.
+  destaque: 160 colaboradores
+  fotos:
+  - arquivo: implasverde-team.jpg
+    legenda: Equipe da Implasverde
+    posicao: 60% 62%
+- cor: branco
+  ano: '2025'
+  titulo: Mestrado com a máquina em produção
+  texto: O Machinery Guardian aplicou IA à manutenção de uma máquina de sacolas por oito meses, integrado ao ERP.
+  destaque: Custo mensal de peças 50% menor
+  fotos:
+  - arquivo: banca.jpg
+    legenda: Com a banca, na defesa do mestrado em fevereiro de 2025
+    posicao: 50% 50%
+  link:
+    texto: Dissertação na UFRN
+    url: https://repositorio.ufrn.br/handle/123456789/63434
+- cor: agua
+  ano: '2026'
+  titulo: IA que cadastra a rede elétrica
+  texto: Na Soluções Integradas, um sistema reconhece 17 classes de ativos em fotos de campo. Foi validado pela
+    Intellissis.
+  destaque: 4 meses, em vez de 2 anos no processo manual
+  fotos:
+  - arquivo: campo-ia.jpg
+    legenda: Ativos detectados pelo sistema em uma foto de campo
+    posicao: 50% 32%
+  - arquivo: campo-ia2.jpg
+    legenda: Transformador, postes e iluminação identificados
+    posicao: 50% 48%
+  - arquivo: campo-ia3.jpg
+    legenda: Detecção em rede com muitos cabos
+    posicao: 50% 40%
+  link:
+    texto: Caso completo
+    url: https://solucoesintegradas.com.br/cases/detector-ativos-eletricos/
+empresas:
+  titulo: Empresas
+  itens:
+  - ano: 2025 a hoje
+    titulo: Soluções Integradas
+    texto: Sócio-administrador. Coordeno o desenvolvimento e a gestão da empresa.
+  - ano: '2025'
+    titulo: Nordeste Fruit
+    texto: Gerente industrial, com equipe de 30 pessoas.
+  - ano: 2021 a 2025
+    titulo: Implasverde
+    texto: Supervisor de manutenção e depois gerente industrial, com 160 colaboradores.
+  - ano: 2019 a 2020
+    titulo: Guararapes Confecções
+    texto: 'Estágio: banco de dados e painéis de produção no corte automatizado.'
+  - ano: 2018 a 2021
+    titulo: IMD, UFRN
+    texto: Protótipos eletrônicos e mecânicos no Laboratório de Prototipagem.
+  - ano: 2016 a 2018
+    titulo: ECT, UFRN
+    texto: Pesquisa em reabilitação virtual, com a luva NEDGlove.
+  - ano: 2015 a 2016
+    titulo: CLBI
+    texto: Estágio em pesquisa aeroespacial.
+formacao:
+  titulo: Formação
+  itens:
+  - ano: 2023 a 2025
+    titulo: Mestrado em Ciência, Tecnologia e Inovação
+    texto: UFRN
+  - ano: 2018 a 2021
+    titulo: Engenharia Mecânica
+    texto: UFRN
+  - ano: 2012 a 2017
+    titulo: Ciências e Tecnologia
+    texto: UFRN
+produtos:
+  titulo: Produtos em que trabalho
+  itens:
+  - titulo: ManOS
+    texto: 'Gestão da manutenção: ordens de serviço, ativos, preventivas e indicadores.'
+    url: https://solucoesintegradas.com.br/manos/
+  - titulo: Quantto
+    texto: Inteligência de preços para supermercados, a partir de notas fiscais públicas.
+    url: https://solucoesintegradas.com.br/quantto/
+publicacoes:
+  titulo: Publicações
+  itens:
+  - year: '2020'
+    title: Detection and Classification of Water Chiller Failures Using Artificial Neural Networks
+    venue: 7th International Conference on Integrity-Reliability-Failure (IRF2020) · Funchal, Portugal · pp. 91–92
+    authors: Cavalcanti, A. F.; Souza, A. S.; Pinto, A. P. V.; Oliveira, L. P. W.; Julião, R. B.; Cabral, M. A.
+      L.; Matamoros, E. P.; Seabra, E. A. R.
+  - year: '2019'
+    title: Average Superficial Roughness Analysis of Manufactured Pipes by 3D Printing
+    venue: 25th ABCM International Congress of Mechanical Engineering (COBEM 2019) · Uberlândia, Brasil
+    authors: Santos, L. F. A.; Rangel, J. F.; Cavalcanti, A. F.; Bessa, K. L.; Santos, W. B. A.
+    link: https://doi.org/10.26678/ABCM.COBEM2019.COB2019-1537
+  - year: '2017'
+    title: Evaluate Leap Motion Control for Multiple Hand Posture Recognition
+    venue: 19th Symposium on Virtual and Augmented Reality (SVR) · Curitiba, Brasil
+    authors: Cavalcanti, A. F.; Medeiros, F. B. S.; Dantas, R. R.
+    link: https://doi.org/10.1109/SVR.2017.49
+  - year: '2016'
+    title: Suporte para Transporte e Lançamento de Carga a Partir de um Veículo Aéreo Não Tripulado
+    venue: IX Congresso Nacional de Engenharia Mecânica (CONEM) · Fortaleza, Brasil
+    authors: Cavalcanti, A. F.; Medeiros Neto, J. F.; Landim, V. R. F.; Dantas, J. B. D.; Albuquerque, G. L. A.
+    link: https://doi.org/10.20906/CPS/CON-2016-0414
+  - year: '2014'
+    title: Small Wheeled Autonomous Mobile Soccer Robot
+    venue: 'Joint Conference on Robotics: SBR-LARS Robotics Symposium and Robocontrol · São Carlos, Brasil · p.
+      49'
+    authors: Cavalcanti, A. F.; Araújo, M. V.; Pedrosa, D. P. F.
+    link: https://doi.org/10.1109/SBR.LARS.Robocontrol.2014.33
+  - year: '2014'
+    title: Sistema de Chute Eletromecânico para Robôs Móveis Autônomos
+    venue: IX Congresso Norte Nordeste de Pesquisa e Inovação (CONNEPI) · São Luís, Brasil
+    authors: Cavalcanti, A. F.; Araújo, M. V.; Pedrosa, D. P. F.
+  - year: '2014'
+    title: Seleção de Mecanismo de Chute para Robô Móvel Autônomo
+    venue: Mostra Nacional de Robótica · São Carlos, Brasil
+    authors: Cavalcanti, A. F.; Araújo, M. V.; Pedrosa, D. P. F.
+  - year: '2013'
+    title: Suporte Articulado para Sistema de Visão Global de Robôs Móveis
+    venue: VIII Congresso Norte Nordeste de Pesquisa e Inovação (CONNEPI) · Salvador, Brasil
+    authors: Cavalcanti, A. F.; Araújo, M. V.; Pedrosa, D. P. F.
+contato:
+  titulo: Tem um problema de fábrica, processo ou dados?
+  texto: Conte o que está travando. Eu respondo por e-mail.
+  botao: Enviar e-mail
+  email: contato@solucoesintegradas.com.br
+  curriculo:
+    texto: Currículo em PDF
+    url: /resume.pdf
+  links:
+  - texto: LinkedIn
+    url: https://linkedin.com/in/afcavalcanti
+  - texto: GitHub
+    url: https://github.com/afcavalcanti
+  - texto: Lattes
+    url: https://lattes.cnpq.br/7757695373242500
+  - texto: ORCID
+    url: https://orcid.org/0000-0002-8186-3208
+menu_nome: Menu principal
