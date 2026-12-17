@@ -1,5 +1,5 @@
-descricao: Engenheiro mecânico que passou pela robótica e pela gerência de fábrica e hoje desenvolve software e
-  IA para a indústria.
+descricao: Engenheiro mecânico que passou pela robótica e pela gerência de fábrica e hoje constrói robôs digitais, que
+  automatizam processos com software e IA.
 menu:
   percurso: Percurso
   empresas: Empresas
@@ -9,8 +9,8 @@ pular: Ir para o conteúdo
 outro:
   sigla: EN
   nome: English
-titulo: De robôs de futebol à IA na indústria
-intro: Passei pela robótica e pela gerência de fábrica. Hoje desenvolvo software e IA.
+titulo: Construo robôs
+intro: Já chutaram bola e já voaram. Hoje são feitos de código e cuidam da parte chata do trabalho.
 retrato: Foto de André Cavalcanti
 capitulos:
 - cor: escuro
