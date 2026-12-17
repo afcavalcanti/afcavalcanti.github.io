@@ -36,13 +36,13 @@ capitulos:
   destaque: Projeto SPACEVANT
   fotos:
   - arquivo: vant-bancada.jpg
-    legenda: Equipe do projeto com o VANT na bancada
+    legenda: O VANT na bancada, com a equipe do projeto em volta
     posicao: 50% 45%
   - arquivo: vant-estrutura.jpg
-    legenda: Equipe sobre uma estrutura metálica
+    legenda: Com a equipe, ao pé do lançador de foguetes
     posicao: 50% 36%
   - arquivo: vant-controle.jpg
-    legenda: Equipe em uma sala com painéis de controle
+    legenda: Selfie com a equipe na sala de controle
     posicao: 50% 40%
   link:
     texto: Artigo no CONEM 2016

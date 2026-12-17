@@ -36,13 +36,13 @@ capitulos:
   destaque: SPACEVANT project
   fotos:
   - arquivo: vant-bancada.jpg
-    legenda: The project team with the UAV on the bench
+    legenda: The UAV on the bench, with the project team around it
     posicao: 50% 45%
   - arquivo: vant-estrutura.jpg
-    legenda: The team on a metal structure
+    legenda: With the team, at the foot of the rocket launcher
     posicao: 50% 36%
   - arquivo: vant-controle.jpg
-    legenda: The team in a room with control panels
+    legenda: Team selfie in the control room
     posicao: 50% 40%
   link:
     texto: CONEM 2016 paper (in Portuguese)
