@@ -30,13 +30,13 @@ capitulos:
     url: https://doi.org/10.1109/SBR.LARS.Robocontrol.2014.33
 - cor: gelo
   ano: '2015'
-  titulo: Um VANT para missões espaciais
+  titulo: Um veículo aéreo não tripulado para missões espaciais
   texto: No Centro de Lançamento da Barreira do Inferno, desenvolvi o suporte que transporta e lança carga a partir
     da aeronave.
   destaque: Projeto SPACEVANT
   fotos:
   - arquivo: vant-bancada.jpg
-    legenda: O VANT na bancada, com a equipe do projeto em volta
+    legenda: A aeronave na bancada, com a equipe do projeto em volta
     posicao: 50% 45%
   - arquivo: vant-estrutura.jpg
     legenda: Com a equipe, ao pé do lançador de foguetes
