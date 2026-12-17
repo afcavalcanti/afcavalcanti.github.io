@@ -1,5 +1,4 @@
-descricao: Mechanical engineer who went from robotics to factory management and now builds digital robots that automate
-  processes with software and AI.
+descricao: Mechanical engineer who went from robotics to factory management and now builds software and AI for industry.
 menu:
   percurso: Journey
   empresas: Companies
@@ -9,8 +8,8 @@ pular: Skip to content
 outro:
   sigla: PT
   nome: Português
-titulo: I build robots
-intro: The first ones kicked a ball. Today's do the boring part, so people can focus on what only they can solve.
+titulo: From soccer robots to industrial AI
+intro: I worked in robotics and ran factory operations. Today I build software and AI.
 retrato: Portrait of André Cavalcanti
 capitulos:
 - cor: escuro
